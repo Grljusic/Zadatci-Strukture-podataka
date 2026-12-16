@@ -139,17 +139,42 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Zadatak1.c" />
-    <ClCompile Include="Zadatak2.c" />
-    <ClCompile Include="Zadatak3.c" />
-    <ClCompile Include="Zadatak4.c" />
-    <ClCompile Include="Zadatak5.c" />
+    <ClCompile Include="Zadatak7.c" />
+    <ClCompile Include="Zadatak8.c" />
+    <ClInclude Include="Zadatak1.c">
+      <FileType>CppCode</FileType>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="Zadatak2.c">
+      <FileType>CppCode</FileType>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="Zadatak3.c">
+      <FileType>CppCode</FileType>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="Zadatak4.c">
+      <FileType>CppCode</FileType>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="Zadatak5.c">
+      <FileType>CppCode</FileType>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClCompile Include="Zadatak6.c">
+      <FileType>CppCode</FileType>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <Text Include="osobe.txt" />
     <Text Include="p1.txt" />
     <Text Include="p2.txt" />
     <Text Include="postfix.txt" />
+    <Text Include="Racun1.txt" />
+    <Text Include="Racun2.txt" />
+    <Text Include="Racun3.txt" />
+    <Text Include="racuni.txt" />
     <Text Include="studenti.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

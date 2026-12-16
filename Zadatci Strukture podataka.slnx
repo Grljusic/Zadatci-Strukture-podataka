@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Zadatci Strukture podataka.vcxproj" />
+  <Project Path="Zadatci Strukture podataka.vcxproj" Id="beca0c96-9e42-4ba3-a1a4-fa80ca295918" />
 </Solution>

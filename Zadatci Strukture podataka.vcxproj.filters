@@ -15,27 +15,42 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Zadatak1.c">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Zadatak2.c">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Zadatak3.c">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Zadatak4.c">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Zadatak5.c">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-  </ItemGroup>
-  <ItemGroup>
     <Text Include="studenti.txt" />
     <Text Include="osobe.txt" />
     <Text Include="p1.txt" />
     <Text Include="p2.txt" />
     <Text Include="postfix.txt" />
+    <Text Include="racuni.txt" />
+    <Text Include="Racun1.txt" />
+    <Text Include="Racun2.txt" />
+    <Text Include="Racun3.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Zadatak1.c">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Zadatak2.c">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Zadatak3.c">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Zadatak4.c">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Zadatak5.c">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Zadatak6.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Zadatak7.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Zadatak8.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
