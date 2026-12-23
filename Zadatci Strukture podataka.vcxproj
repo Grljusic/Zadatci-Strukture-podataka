@@ -139,6 +139,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Zadatak 9.c" />
     <ClCompile Include="Zadatak7.c" />
     <ClCompile Include="Zadatak8.c" />
     <ClInclude Include="Zadatak1.c">
